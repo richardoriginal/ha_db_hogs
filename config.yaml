@@ -1,0 +1,20 @@
+# ha_db_hogs config file
+
+db_type: sqlite
+sqlite_path: home-assistant_v2.db
+# For MariaDB:
+# mariadb_host: localhost
+# mariadb_user: homeassistant
+# mariadb_password: yourpassword
+# mariadb_database: homeassistant
+
+history_file: db_hog_history.json
+limit: 100
+compare_with_history: true
+
+thresholds:
+  influxdb_updates_per_hour: 200   # Anything above goes to influxdb
+  exclude_updates_per_hour: 0.01   # Anything below excluded from recorder
+
+output:
+  show_reason: true

@@ -1,0 +1,16 @@
+db_type: mariadb
+mariadb_host: 192.168.1.50
+mariadb_user: ha_user
+mariadb_password: mysecret
+mariadb_database: homeassistant
+
+history_file: /config/db_hog_history.json
+limit: 200
+compare_with_history: true
+
+thresholds:
+  influxdb_updates_per_hour: 500
+  exclude_updates_per_hour: 0.05
+
+output:
+  show_reason: true
